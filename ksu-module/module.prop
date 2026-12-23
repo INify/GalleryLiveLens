@@ -1,0 +1,6 @@
+id=gallery_live_lens
+name=Gallery Live Lens
+version=v1.0.0
+versionCode=100
+author=INify
+description=Offline iOS-style Live Text & QR Code Peek/Pop for Xiaomi HyperOS 4.0 Gallery (PP-OCRv6 Small + ML Kit + zero-touch inotifyd auto-wake, no Xposed required).
